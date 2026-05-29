@@ -1,49 +1,54 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Queens Of Change Foundation | Rising Together</title>
+    <title>She Can Foundation | Rising Together</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,700;1,400&display=swap" rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap"
+        rel="stylesheet" />
     <style>
-        *, *::before, *::after {
+        *,
+        *::before,
+        *::after {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
         }
 
         :root {
-            --bg-primary: #fdfaf6;
-            --bg-secondary: #f6efe6;
-            --text-primary: #1c1512;
-            --text-secondary: #65544e;
-            --brand: #c35938;
-            --brand-hover: #9c3c1e;
-            --accent: #dca353;
+            --bg-primary: #faf7f4;
+            --bg-secondary: #f0e9e1;
+            --text-primary: #1a1410;
+            --text-secondary: #6b5a52;
+            --brand: #7c3d6e;
+            --brand-hover: #5e2c53;
+            --accent: #d4875a;
             --card-bg: #ffffff;
-            --border: rgba(195, 89, 56, 0.12);
+            --border: rgba(124, 61, 110, 0.12);
             --shadow: 0 10px 40px rgba(28, 21, 18, 0.05);
-            --nav-bg: rgba(253, 250, 246, 0.92);
+            --nav-bg: rgba(250, 247, 244, 0.92);
         }
 
         [data-theme="dark"] {
-            --bg-primary: #120e0d;
-            --bg-secondary: #1a1412;
-            --text-primary: #fdfaf6;
-            --text-secondary: #aa9c95;
-            --brand: #df704b;
-            --brand-hover: #f18c69;
-            --accent: #e5b36b;
-            --card-bg: #1e1715;
-            --border: rgba(223, 112, 75, 0.15);
+            --bg-primary: #110d10;
+            --bg-secondary: #1a1218;
+            --text-primary: #faf7f4;
+            --text-secondary: #a8929e;
+            --brand: #c47eb5;
+            --brand-hover: #da9acb;
+            --accent: #e09a6d;
+            --card-bg: #1d1519;
+            --border: rgba(196, 126, 181, 0.15);
             --shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
-            --nav-bg: rgba(18, 14, 13, 0.92);
+            --nav-bg: rgba(17, 13, 16, 0.92);
         }
 
         body {
-            font-family: 'Inter', sans-serif;
+            font-family: 'DM Sans', sans-serif;
             background-color: var(--bg-primary);
             color: var(--text-primary);
             transition: background-color 0.4s ease, color 0.4s ease;
@@ -81,10 +86,10 @@
         }
 
         .logo {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.4rem;
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.55rem;
             font-weight: 700;
-            letter-spacing: -0.02em;
+            letter-spacing: -0.01em;
         }
 
         .logo span {
@@ -115,13 +120,13 @@
 
         .nav-links button:hover {
             color: var(--brand);
-            background-color: rgba(195, 89, 56, 0.06);
+            background-color: rgba(124, 61, 110, 0.06);
         }
 
         .nav-links button.active {
             color: var(--brand);
             font-weight: 600;
-            background-color: rgba(195, 89, 56, 0.08);
+            background-color: rgba(124, 61, 110, 0.08);
         }
 
         .nav-links button.cta {
@@ -129,14 +134,14 @@
             color: #ffffff;
             font-weight: 500;
             padding: 0.6rem 1.4rem;
-            box-shadow: 0 4px 15px rgba(195, 89, 56, 0.25);
+            box-shadow: 0 4px 15px rgba(124, 61, 110, 0.25);
             transition: background-color 0.25s ease, transform 0.2s ease, box-shadow 0.25s ease;
         }
 
         .nav-links button.cta:hover {
             background-color: var(--brand-hover);
             transform: translateY(-1px);
-            box-shadow: 0 6px 20px rgba(195, 89, 56, 0.35);
+            box-shadow: 0 6px 20px rgba(124, 61, 110, 0.35);
         }
 
         .theme-toggle {
@@ -269,7 +274,7 @@
         }
 
         .hero-title {
-            font-family: 'Playfair Display', serif;
+            font-family: 'Cormorant Garamond', serif;
             font-size: clamp(2.5rem, 5vw, 4.2rem);
             font-weight: 700;
             line-height: 1.15;
@@ -304,14 +309,14 @@
             font-weight: 600;
             padding: 0.9rem 2.2rem;
             border-radius: 50px;
-            box-shadow: 0 6px 20px rgba(195, 89, 56, 0.25);
+            box-shadow: 0 6px 20px rgba(124, 61, 110, 0.25);
             transition: background-color 0.25s ease, transform 0.2s ease, box-shadow 0.25s ease;
         }
 
         .btn-filled:hover {
             background-color: var(--brand-hover);
             transform: translateY(-2px);
-            box-shadow: 0 8px 25px rgba(195, 89, 56, 0.35);
+            box-shadow: 0 8px 25px rgba(124, 61, 110, 0.35);
         }
 
         .btn-outline {
@@ -344,7 +349,7 @@
         }
 
         .stat-value {
-            font-family: 'Playfair Display', serif;
+            font-family: 'Cormorant Garamond', serif;
             font-size: 2.2rem;
             font-weight: 700;
             color: var(--brand);
@@ -411,7 +416,7 @@
         }
 
         .hero-card-quote {
-            font-family: 'Playfair Display', serif;
+            font-family: 'Cormorant Garamond', serif;
             font-size: 0.95rem;
             font-style: italic;
             color: var(--text-primary);
@@ -437,7 +442,7 @@
         }
 
         .section-title {
-            font-family: 'Playfair Display', serif;
+            font-family: 'Cormorant Garamond', serif;
             font-size: clamp(2rem, 4vw, 3rem);
             font-weight: 700;
             line-height: 1.2;
@@ -464,7 +469,7 @@
         }
 
         .about-text-content blockquote {
-            font-family: 'Playfair Display', serif;
+            font-family: 'Cormorant Garamond', serif;
             font-size: 1.35rem;
             line-height: 1.45;
             color: var(--text-primary);
@@ -559,7 +564,7 @@
         }
 
         .program-num {
-            font-family: 'Playfair Display', serif;
+            font-family: 'Cormorant Garamond', serif;
             font-size: 3.5rem;
             font-weight: 700;
             color: var(--bg-secondary);
@@ -569,7 +574,7 @@
         }
 
         .program-card:hover .program-num {
-            color: rgba(195, 89, 56, 0.1);
+            color: rgba(124, 61, 110, 0.1);
         }
 
         .program-card h3 {
@@ -628,7 +633,7 @@
             background-color: var(--brand);
             border-color: var(--brand);
             color: #ffffff;
-            box-shadow: 0 4px 12px rgba(195, 89, 56, 0.2);
+            box-shadow: 0 4px 12px rgba(124, 61, 110, 0.2);
         }
 
         .gi-benefits {
@@ -650,7 +655,7 @@
             width: 20px;
             height: 20px;
             border-radius: 50%;
-            background-color: rgba(195, 89, 56, 0.1);
+            background-color: rgba(124, 61, 110, 0.1);
             color: var(--brand);
             display: flex;
             align-items: center;
@@ -669,7 +674,7 @@
         }
 
         .form-title {
-            font-family: 'Playfair Display', serif;
+            font-family: 'Cormorant Garamond', serif;
             font-size: 1.6rem;
             font-weight: 700;
             margin-bottom: 0.5rem;
@@ -710,7 +715,7 @@
 
         .form-input:focus {
             border-color: var(--brand);
-            box-shadow: 0 0 0 3px rgba(195, 89, 56, 0.1);
+            box-shadow: 0 0 0 3px rgba(124, 61, 110, 0.1);
         }
 
         textarea.form-input {
@@ -725,7 +730,7 @@
             font-weight: 600;
             padding: 1rem;
             border-radius: 12px;
-            box-shadow: 0 4px 15px rgba(195, 89, 56, 0.2);
+            box-shadow: 0 4px 15px rgba(124, 61, 110, 0.2);
             transition: background-color 0.25s ease, transform 0.2s ease;
             margin-top: 1rem;
         }
@@ -763,7 +768,7 @@
             width: 64px;
             height: 64px;
             border-radius: 50%;
-            background-color: rgba(220, 163, 83, 0.1);
+            background-color: rgba(212, 135, 90, 0.1);
             color: var(--accent);
             display: flex;
             align-items: center;
@@ -773,10 +778,10 @@
         }
 
         footer {
-            background-color: #120e0d;
-            color: #fdfaf6;
+            background-color: #0e0910;
+            color: #faf7f4;
             padding: 5rem 6% 3rem;
-            border-top: 1px solid rgba(253, 250, 246, 0.08);
+            border-top: 1px solid rgba(250, 247, 244, 0.08);
         }
 
         .footer-grid {
@@ -784,7 +789,7 @@
             grid-template-columns: 1.5fr 1fr 1fr;
             gap: 5rem;
             padding-bottom: 4rem;
-            border-bottom: 1px solid rgba(253, 250, 246, 0.08);
+            border-bottom: 1px solid rgba(250, 247, 244, 0.08);
         }
 
         .footer-brand .logo {
@@ -792,7 +797,7 @@
         }
 
         .footer-brand p {
-            color: #aa9c95;
+            color: #a8929e;
             font-size: 0.9rem;
             max-width: 320px;
             margin-bottom: 2rem;
@@ -808,8 +813,8 @@
             width: 38px;
             height: 38px;
             border-radius: 50%;
-            border: 1px solid rgba(253, 250, 246, 0.12);
-            color: #aa9c95;
+            border: 1px solid rgba(250, 247, 244, 0.12);
+            color: #a8929e;
             display: flex;
             align-items: center;
             justify-content: center;
@@ -821,7 +826,7 @@
         .social-btn:hover {
             border-color: var(--accent);
             color: var(--accent);
-            background-color: rgba(220, 163, 83, 0.05);
+            background-color: rgba(212, 135, 90, 0.05);
         }
 
         .footer-col h4 {
@@ -829,7 +834,7 @@
             font-weight: 600;
             text-transform: uppercase;
             letter-spacing: 0.08em;
-            color: rgba(253, 250, 246, 0.4);
+            color: rgba(250, 247, 244, 0.4);
             margin-bottom: 1.5rem;
         }
 
@@ -841,7 +846,7 @@
         }
 
         .footer-links button {
-            color: #aa9c95;
+            color: #a8929e;
             font-size: 0.9rem;
             transition: color 0.25s ease;
             text-align: left;
@@ -856,7 +861,7 @@
             justify-content: space-between;
             align-items: center;
             padding-top: 2rem;
-            color: rgba(253, 250, 246, 0.3);
+            color: rgba(250, 247, 244, 0.3);
             font-size: 0.8rem;
             flex-wrap: wrap;
             gap: 1rem;
@@ -961,22 +966,37 @@
         }
     </style>
 </head>
+
 <body>
 
     <nav>
         <button class="logo" onclick="switchTab('home')">
-            Queens<span>Of</span>Change
+            She<span> Can</span>
         </button>
         <div class="nav-right">
             <ul class="nav-links" id="mobileMenu">
                 <li><button onclick="switchTab('home')" class="nav-btn active" data-target="home">Home</button></li>
                 <li><button onclick="switchTab('about')" class="nav-btn" data-target="about">About</button></li>
-                <li><button onclick="switchTab('programs')" class="nav-btn" data-target="programs">Programs</button></li>
-                <li><button onclick="switchTab('volunteer')" class="nav-btn cta" data-target="volunteer">Get Involved</button></li>
+                <li><button onclick="switchTab('programs')" class="nav-btn" data-target="programs">Programs</button>
+                </li>
+                <li><button onclick="switchTab('volunteer')" class="nav-btn cta" data-target="volunteer">Get
+                        Involved</button></li>
             </ul>
             <button class="theme-toggle" aria-label="Toggle dark mode" onclick="toggleTheme()">
-                <svg class="moon-icon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-                <svg class="sun-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                <svg class="moon-icon" viewBox="0 0 24 24">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+                <svg class="sun-icon" viewBox="0 0 24 24">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                </svg>
             </button>
             <button class="menu-toggle" aria-label="Toggle mobile menu" onclick="toggleMenu()" id="menuToggleBtn">
                 <span></span>
@@ -987,13 +1007,16 @@
     </nav>
 
     <main class="main-container">
-        
+
+        <!-- HOME -->
         <section id="panel-home" class="tab-panel active">
             <div class="hero-section">
                 <div class="hero-content">
                     <div class="badge">Grassroots Leadership</div>
                     <h1 class="hero-title">Where raw potential<br />meets <em>real opportunity.</em></h1>
-                    <p class="hero-desc">Queens Of Change Foundation is a community-first organization built to empower women and girls from underserved communities. Through focused skills training, life-changing scholarships, and long-term counseling, we walk the path with you.</p>
+                    <p class="hero-desc">She Can Foundation is a community-first organization built to empower women and
+                        girls from underserved communities. Through focused skills training, life-changing scholarships,
+                        and long-term counseling, we walk the path with you.</p>
                     <div class="hero-actions">
                         <button class="btn-filled" onclick="switchTab('volunteer')">Volunteer With Us</button>
                         <button class="btn-outline" onclick="switchTab('about')">Read Our Story</button>
@@ -1015,17 +1038,19 @@
                 </div>
                 <div class="hero-media">
                     <div class="image-wrapper">
-                        <img src="womeneverywhere2.jpg" alt="Queens Of Change community gathering" />
+                        <img src="womeneverywhere2.jpg" alt="She Can community gathering" />
                     </div>
                     <div class="hero-card">
                         <div class="hero-card-header"></div>
-                        <p class="hero-card-quote">"Before QOC, I only thought of surviving. Now, I see a future where I lead."</p>
+                        <p class="hero-card-quote">"Before She Can, I only thought of surviving. Now, I see a future
+                            where I lead."</p>
                         <p class="hero-card-author">— Priya R., Tailoring Graduate</p>
                     </div>
                 </div>
             </div>
         </section>
 
+        <!-- ABOUT -->
         <section id="panel-about" class="tab-panel">
             <div class="section-padding">
                 <div class="section-header">
@@ -1034,30 +1059,39 @@
                 </div>
                 <div class="grid-two-col">
                     <div class="about-text-content">
-                        <p>Founded in 2019, Queens Of Change Foundation began because we saw that typical, boilerplate empowerment initiatives were high on promises but low on custom, personal support. We observed bright, capable women falling through systemic cracks because they lacked a long-term safety net.</p>
-                        <blockquote>"We do not hand out quick certificates to tick a corporate compliance box. We build lifelong circles of support."</blockquote>
-                        <p>We work directly at the block level. We ask, we listen, and then we co-design our solutions with the community members themselves. That is why our initiatives boast sustainable life changes rather than fleeting statistics.</p>
+                        <p>Founded in 2019, She Can Foundation began because we saw that typical, boilerplate
+                            empowerment initiatives were high on promises but low on custom, personal support. We
+                            observed bright, capable women falling through systemic cracks because they lacked a
+                            long-term safety net.</p>
+                        <blockquote>"We do not hand out quick certificates to tick a corporate compliance box. We build
+                            lifelong circles of support."</blockquote>
+                        <p>We work directly at the block level. We ask, we listen, and then we co-design our solutions
+                            with the community members themselves. That is why our initiatives boast sustainable life
+                            changes rather than fleeting statistics.</p>
                     </div>
                     <div class="pillar-list">
                         <div class="pillar-card">
                             <div class="pillar-icon">🤝</div>
                             <div class="pillar-info">
                                 <h4>Co-Designed Solutions</h4>
-                                <p>We don't impose frameworks from above. We design our training programs beside the very women who use them.</p>
+                                <p>We don't impose frameworks from above. We design our training programs beside the
+                                    very women who use them.</p>
                             </div>
                         </div>
                         <div class="pillar-card">
                             <div class="pillar-icon">⚡</div>
                             <div class="pillar-info">
                                 <h4>Unwavering Integrity</h4>
-                                <p>We maintain full financial clarity and realistic outcome metrics. We focus on real breakthroughs over perfect marketing.</p>
+                                <p>We maintain full financial clarity and realistic outcome metrics. We focus on real
+                                    breakthroughs over perfect marketing.</p>
                             </div>
                         </div>
                         <div class="pillar-card">
                             <div class="pillar-icon">🌱</div>
                             <div class="pillar-info">
                                 <h4>Holistic Healing</h4>
-                                <p>Skills training alone is incomplete without mental wellness. We integrate guided peer-support systems into every path.</p>
+                                <p>Skills training alone is incomplete without mental wellness. We integrate guided
+                                    peer-support systems into every path.</p>
                             </div>
                         </div>
                     </div>
@@ -1065,6 +1099,7 @@
             </div>
         </section>
 
+        <!-- PROGRAMS -->
         <section id="panel-programs" class="tab-panel">
             <div class="section-padding">
                 <div class="section-header">
@@ -1075,45 +1110,55 @@
                     <div class="program-card">
                         <span class="program-num">01</span>
                         <h3>Vocational Fellowships</h3>
-                        <p>Intensive hand-holding training sessions in financial management, digital literacy, and craft micro-entrepreneurship.</p>
+                        <p>Intensive hand-holding training sessions in financial management, digital literacy, and craft
+                            micro-entrepreneurship.</p>
                     </div>
                     <div class="program-card">
                         <span class="program-num">02</span>
                         <h3>The Rise Scholarship</h3>
-                        <p>Direct academic and structural funding allowing girls and returning adult students to complete their schooling.</p>
+                        <p>Direct academic and structural funding allowing girls and returning adult students to
+                            complete their schooling.</p>
                     </div>
                     <div class="program-card">
                         <span class="program-num">03</span>
                         <h3>Wellness Circles</h3>
-                        <p>Protected, guided counseling services and shared peer circles helping women heal from systemic and domestic hurdles.</p>
+                        <p>Protected, guided counseling services and shared peer circles helping women heal from
+                            systemic and domestic hurdles.</p>
                     </div>
                     <div class="program-card">
                         <span class="program-num">04</span>
                         <h3>Legal Pop-Ups</h3>
-                        <p>Direct legal counseling, basic rights workshops, and identification document support delivered directly to remote blocks.</p>
+                        <p>Direct legal counseling, basic rights workshops, and identification document support
+                            delivered directly to remote blocks.</p>
                     </div>
                     <div class="program-card">
                         <span class="program-num">05</span>
                         <h3>Emergency Shelters</h3>
-                        <p>Immediate, secure safe spaces and housing support for women escaping domestic crises, with rapid-rehousing plans.</p>
+                        <p>Immediate, secure safe spaces and housing support for women escaping domestic crises, with
+                            rapid-rehousing plans.</p>
                     </div>
                     <div class="program-card">
                         <span class="program-num">06</span>
                         <h3>Outreach Fellowships</h3>
-                        <p>Selecting and mentoring local women to become micro-leaders, driving community change directly within their own streets.</p>
+                        <p>Selecting and mentoring local women to become micro-leaders, driving community change
+                            directly within their own streets.</p>
                     </div>
                 </div>
             </div>
         </section>
 
+        <!-- GET INVOLVED -->
         <section id="panel-volunteer" class="tab-panel">
             <div class="section-padding">
                 <div class="get-involved-wrapper">
                     <div class="gi-intro">
                         <div class="badge">Join The Action</div>
-                        <h2 class="section-title" style="margin-bottom: 1.5rem;">Be the <em>catalyst</em> for sustainable change.</h2>
-                        <p style="color: var(--text-secondary); line-height: 1.7;">Whether you can offer professional coaching skills, structural sponsorships, or a regular donation, you help us open critical doors. Click an option below to get started:</p>
-                        
+                        <h2 class="section-title" style="margin-bottom: 1.5rem;">Be the <em>catalyst</em> for
+                            sustainable change.</h2>
+                        <p style="color: var(--text-secondary); line-height: 1.7;">Whether you can offer professional
+                            coaching skills, structural sponsorships, or a regular donation, you help us open critical
+                            doors. Click an option below to get started:</p>
+
                         <div class="gi-options">
                             <button class="opt-btn active" onclick="setInvolvementType('volunteer')">Volunteer</button>
                             <button class="opt-btn" onclick="setInvolvementType('mentor')">Mentor a Student</button>
@@ -1138,8 +1183,9 @@
 
                     <div class="gi-form-box">
                         <h3 class="form-title" id="formTitle">Become a Volunteer</h3>
-                        <p class="form-subtitle" id="formSubtitle">Share your expertise and build real skills on the ground.</p>
-                        
+                        <p class="form-subtitle" id="formSubtitle">Share your expertise and build real skills on the
+                            ground.</p>
+
                         <form id="involvementForm" onsubmit="handleFormSubmit(event)">
                             <div class="form-group">
                                 <label class="form-label">Full Name</label>
@@ -1151,11 +1197,13 @@
                             </div>
                             <div class="form-group" id="dynamicFieldGroup">
                                 <label class="form-label" id="dynamicFieldLabel">Skills you want to share</label>
-                                <input type="text" required class="form-input" id="dynamicFieldInput" placeholder="Design, basic coding, stitching, finance..." />
+                                <input type="text" required class="form-input" id="dynamicFieldInput"
+                                    placeholder="Design, basic coding, stitching, finance..." />
                             </div>
                             <div class="form-group">
                                 <label class="form-label">Why do you want to join us?</label>
-                                <textarea required class="form-input" placeholder="Tell us a little bit about your interest..."></textarea>
+                                <textarea required class="form-input"
+                                    placeholder="Tell us a little bit about your interest..."></textarea>
                             </div>
                             <button type="submit" class="form-submit" id="submitBtn">Send Application</button>
                         </form>
@@ -1163,8 +1211,10 @@
                         <div class="form-success-overlay" id="successOverlay">
                             <div class="success-icon">✓</div>
                             <h3 class="form-title">Thank you!</h3>
-                            <p class="form-subtitle" style="margin-bottom: 0;" id="successMsg">Your request has been received. Our team will contact you within two business days.</p>
-                            <button class="btn-outline" style="margin-top: 2rem; width: 100%;" onclick="resetFormState()">Done</button>
+                            <p class="form-subtitle" style="margin-bottom: 0;" id="successMsg">Your request has been
+                                received. Our team will contact you within two business days.</p>
+                            <button class="btn-outline" style="margin-top: 2rem; width: 100%;"
+                                onclick="resetFormState()">Done</button>
                         </div>
                     </div>
                 </div>
@@ -1176,10 +1226,11 @@
     <footer>
         <div class="footer-grid">
             <div class="footer-brand">
-                <div class="logo" style="color: #fdfaf6;">
-                    Queens<span>Of</span>Change
+                <div class="logo" style="color: #faf7f4;">
+                    She<span> Can</span>
                 </div>
-                <p>Ensuring that where a woman begins her journey is never where she is forced to end it. Founded 2019.</p>
+                <p>Ensuring that where a woman begins her journey is never where she is forced to end it. Founded 2019.
+                </p>
                 <div class="social-row">
                     <button class="social-btn" aria-label="Instagram">ig</button>
                     <button class="social-btn" aria-label="LinkedIn">in</button>
@@ -1198,13 +1249,13 @@
                 <h4>Contact Us</h4>
                 <ul class="footer-links">
                     <li><button onclick="switchTab('volunteer')">Donate Portal</button></li>
-                    <li><button>hello@queensofchange.org</button></li>
+                    <li><button>hello@shecan.org</button></li>
                     <li><button>Press inquiries</button></li>
                 </ul>
             </div>
         </div>
         <div class="footer-bottom">
-            <span>&copy; 2026 Queens Of Change Foundation. All rights reserved.</span>
+            <span>&copy; 2026 She Can Foundation. All rights reserved.</span>
             <span>Hand-crafted for real, community-led change.</span>
         </div>
     </footer>
@@ -1217,7 +1268,7 @@
             localStorage.setItem('theme', targetTheme);
         }
 
-        const initialTheme = localStorage.getItem('theme') || 
+        const initialTheme = localStorage.getItem('theme') ||
             (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
         document.documentElement.setAttribute('data-theme', initialTheme);
 
@@ -1258,9 +1309,9 @@
                 let current = 0;
                 const speed = target > 500 ? 15 : 40;
                 const increment = Math.ceil(target / speed);
-                
+
                 counter.innerText = '0';
-                
+
                 const updateCount = () => {
                     current += increment;
                     if (current >= target) {
@@ -1350,4 +1401,5 @@
         });
     </script>
 </body>
+
 </html>
